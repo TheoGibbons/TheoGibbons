@@ -152,16 +152,23 @@ Generates passwords... Simple.
 
 ## <img src="https://theogibbons.github.io/timezone-converter/favicon.ico" alt="App Icon" height="25px" style="background:white"> Timezone Converter
 
-![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Link](https://theogibbons.github.io/timezone-converter/index.html) · [GitHub](https://github.com/TheoGibbons/timezone-converter)
+[Link](https://theogibbons.github.io/timezone-converter/index.html) · [Meeting Planner](https://theogibbons.github.io/timezone-converter/meeting-planner.html) · [GitHub](https://github.com/TheoGibbons/timezone-converter)
 
 What time is it in another timezone? Add as many timezones as you want.
 
 - Page state saves automatically to LocalStorage
-- The list of available timezones comes from the browser's JavaScript environment, so every timezone is supported
+- Search by city, US state, country, abbreviation (PST, NZDT) or UTC offset
+- Timezone data is bundled and kept up to date automatically, so it works offline as an installable PWA
 
-**Use:** 0 · **Size:** 1
+The Meeting Planner page lines your timezones up side by side, hour by hour, colour-coded by time of day, so you can find a meeting time that suits everyone.
+
+- Step earlier or later by the interval, an hour or a day, or stretch the range instead
+- Warns when daylight savings near the dates you're looking at
+- Share the planner as a link
+
+**Use:** 0 · **Size:** 2
 
 ## Chatbot Widget
 
