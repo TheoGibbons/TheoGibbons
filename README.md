@@ -540,6 +540,25 @@ A Markdown editor with a live preview beside it. It's a fork of [tanabe/markdown
 
 **Use:** 0 · **Size:** 1
 
+## <img src="https://short.sinkmailer.com/favicon.svg" alt="App Icon" height="25px"> URL Shortener
+
+![No account](https://img.shields.io/badge/no%20account-blue) ![QR code](https://img.shields.io/badge/qr%20code-blue) ![Expiring links](https://img.shields.io/badge/expiring%20links-blue) ![API](https://img.shields.io/badge/api-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+
+[Link](https://short.sinkmailer.com/) · [GitHub](https://github.com/TheoGibbons/url-short) · [API docs](https://short.sinkmailer.com/gen)
+
+To use: click the link and paste a URL. No account needed.
+
+Paste a long URL and get back a short one, like `https://short.sinkmailer.com/AbC123xy`, plus a QR code. Built for very long links: I regularly shorten ones close to 8,000 characters.
+
+- Takes URLs up to 15,000 characters
+- A QR code for every link, downloadable as a PNG
+- Links never expire unless you choose an expiry: an hour, a day, a week, or any custom time
+- Your recent links are kept in your browser, not in an account
+- Other sites can create short links with one POST request
+- One container, no external services
+
+**Use:** 0 · **Size:** 3
+
 # Info
 
 I build apps to be fast and easy to use, so you can spend less time on your computer and more time doing other things. I also build apps I use myself, shaped around how I actually use them.
