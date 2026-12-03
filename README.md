@@ -559,6 +559,24 @@ Paste a long URL and get back a short one, like `https://short.sinkmailer.com/Ab
 
 **Use:** 0 · **Size:** 3
 
+## <img src="https://theogibbons.github.io/to-qr/favicon.svg" alt="App Icon" height="25px"> To QR
+
+![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![QR code](https://img.shields.io/badge/qr%20code-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+
+[Demo](https://theogibbons.github.io/to-qr/index.html) · [GitHub](https://github.com/TheoGibbons/to-qr)
+
+To use: click the link and start typing. No account needed.
+
+Move text from one device to another. Type or paste it, then scan the QR code with the other device.
+
+- The code updates as you type, and emoji and non-Latin text come through intact
+- A byte counter shows how close you are to the limit for the chosen error-correction level (2,953 bytes at most)
+- Fullscreen mode keeps the screen awake while you scan
+- Download the code as a PNG
+- Runs entirely in the browser, so nothing you type is stored or sent
+
+**Use:** 0 · **Size:** 1
+
 # Info
 
 I build apps to be fast and easy to use, so you can spend less time on your computer and more time doing other things. I also build apps I use myself, shaped around how I actually use them.
