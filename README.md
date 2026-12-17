@@ -5,7 +5,16 @@ Each project has two ratings, scored between 0 and 10:
 - **Use** — how much effort it takes to try it out.  10 being the most complex to set up. Most apps  are a 0 or 1 and you can just click the link and use without creating an account.
 - **Size** — how big the app is. E.g. a single page app hosted on GitHub Pages with no server is a 0, but something that needs a server, DNS config etc. is higher.
 
-## <img src="https://www.remote-desktop.co/favicon.svg" alt="App Icon" height="25px"> Remote Desktop
+## Contents
+
+- **Desktop and phone:** [Remote Desktop](#-remote-desktop) · [MySQL Browser](#-mysql-browser) · [Privacy Screen](#-privacy-screen) · [Windows Terminal session drawer](#windows-terminal-session-drawer) · [OnTopReplica](#-ontopreplica)
+- **In the browser:** [Notes](#-notes-aka-simple-drawing-pad) · [Sink Mailer](#-sink-mailer) · [Measure the Baby](#-measure-the-baby) · [Learn Anything](#-learn-anything) · [Dishly](#-dishly) · [Baby Sign Language](#-baby-sign-language) · [Shred Link](#-shred-link) · [URL Shortener](#-url-shortener) · [Password Generator](#-password-generator) · [Timezone Converter](#-timezone-converter) · [Record Yourself](#-record-yourself) · [Markdown Live Preview](#-markdown-live-preview) · [To QR](#-to-qr) · [What's On Today](#-whats-on-today-whitehorse-activities) · [Crafting Calculator](#-crafting-calculator) · [Tailwind Class Search](#tailwind-class-search) · [Colour Matcher](#colour-matcher) · [QR Video](#qr-video) · [Image Measurer](#-image-measurer) · [Box](#-box) · [Tank Track Simulator](#tank-track-simulator) · [Bezier Curve Drawer](#bezier-curve-drawer) · [Matrix Multiplication Calculator](#matrix-multiplication-calculator)
+- **Libraries:** [Chatbot Widget](#chatbot-widget) · [Audio Visualiser](#audio-visualiser) · [JS Zoomer](#js-zoomer) · [Infinite Spinner](#infinite-spinner)
+- **Game add-ons and mods:** [ItemPlanner](#-itemplanner) · [Professionator](#professionator) · [Astroneer EVA Spawn Fix](#astroneer-eva-spawn-fix)
+- **Servers and APIs:** [Render Service](#render-service-playwright) · [Unix Simple Website Backup](#unix-simple-website-backup)
+- **Questions:** [why I build them, privacy, and more](#info)
+
+## <img src="https://www.remote-desktop.co/favicon.svg" alt="" height="25px"> Remote Desktop
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Windows](https://img.shields.io/badge/windows-blue) ![Android](https://img.shields.io/badge/android-blue) ![End to end encrypted](https://img.shields.io/badge/end%20to%20end%20encrypted-blue) ![Self hostable](https://img.shields.io/badge/self%20hostable-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -24,13 +33,13 @@ Control a Windows PC from Android, control Android from Windows, control one PC 
 - Every install has its own keypair, and a new device triggers an approve/deny prompt with a device code to compare
 - Scan a QR code to copy the server URL and key between devices
 - Self-host the relay with one `docker compose` deployment, standalone or behind Traefik
-- Windows app in C#/WPF (.NET 8), Android app in Kotlin, relay in Node.js
+- Windows app in C#/WPF (.NET 10), Android app in Kotlin, relay in Node.js
 
 **Privacy mode:** tap **Privacy** while viewing a Windows PC from Android to black out its physical monitors and block local keyboard and mouse input while you continue viewing and controlling it remotely. Tap **Show PC** or type `unlock` on the PC's keyboard to restore local access.
 
 **Use:** 3 · **Size:** 9
 
-## <img src="https://theogibbons.github.io/notes/favicon.png" alt="App Icon" height="25px"> Notes (aka Simple Drawing Pad)
+## <img src="https://theogibbons.github.io/notes/favicon.png" alt="" height="25px"> Notes (aka Simple Drawing Pad)
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Export Image](https://img.shields.io/badge/export%20image-blue) ![Local Save](https://img.shields.io/badge/local%20save-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -40,25 +49,23 @@ To use: click the link. No account needed.
 
 Simple drawing pad with an infinite canvas.
 
-- Works offline and online
-- Installable PWA (Progressive Web App)
-- Draw arrows
-- Draw rectangles
-- Draw circles
-- Draw text
-- Pen drawing
-- Insert images (crop, rotate)
-- Ctrl+V to paste images
-- Ctrl+S to instantly save
-- Save as PNG, WebP etc.
-- Save the project in LocalStorage
+- Pen, text, arrows, lines, rectangles and circles, with fills, dashed or dotted lines and opacity
+- Select one item or many, then move, resize, rotate, restyle, reorder or delete them together
+- An eraser that rubs out just part of a pen stroke
+- Paste or drop in images, crop them without losing the original, and give them a border
+- Copy and paste shapes, and paste images or text from other apps
+- Zoom with the mouse wheel, a trackpad or a pinch, and pan with the Hand tool or the middle mouse button
+- Hold Shift for squares, circles and 15° angles
+- Save as a high-resolution PNG, JPEG or WebP, a vector SVG, or a PDF, trimmed to your drawing
+- Saves are kept in your browser, with a preview of each one
+- Works on phones and tablets as well as with a mouse
+- Installable PWA that works fully offline
 
 Built because I was tired of Paint's limited drawing space and simplistic functions. The complexity of GIMP/Illustrator isn't suitable for simple everyday tasks either, so this app sits somewhere between the two.
-Very functional, but I haven't done any work on making the UI pretty.
 
 **Use:** 0 · **Size:** 4
 
-## <img src="https://www.sinkmailer.com/favicon.ico" alt="App Icon" height="25px"> Sink Mailer
+## <img src="https://www.sinkmailer.com/icon.svg" alt="" height="25px"> Sink Mailer
 
 ![Account required](https://img.shields.io/badge/account%20required-blue) ![Hosted](https://img.shields.io/badge/hosted-blue) ![SMTP](https://img.shields.io/badge/smtp-blue) ![Multi user](https://img.shields.io/badge/multi%20user-blue)
 
@@ -71,16 +78,20 @@ Send any email from your app with the knowledge that it won't reach a real user,
 
 - Create multiple inboxes (one per project, or per environment)
 - Invite other users to your inboxes
+- Each inbox can have several named sets of SMTP credentials and API tokens, one each for your website, CI and so on, and any one can be revoked without breaking the others
+- Read captured emails over an API, for example from your tests
 - Save emails as `.eml` files
 - Never worry about emails reaching their destination
 
 **Use:** 3 · **Size:** 8
 
-## <img src="https://www.mysql-browser.com/favicon.svg" alt="App Icon" height="25px"> MySQL Browser
+## <img src="https://www.mysql-browser.com/favicon.svg" alt="" height="25px"> MySQL Browser
 
 ![Desktop app](https://img.shields.io/badge/desktop%20app-blue) ![Windows](https://img.shields.io/badge/windows-blue) ![Electron](https://img.shields.io/badge/electron-blue) ![SSH](https://img.shields.io/badge/ssh-blue) ![Auto updates](https://img.shields.io/badge/auto%20updates-blue)
 
-[Link](https://www.mysql-browser.com/)
+[Link](https://www.mysql-browser.com/) · [GitHub](https://github.com/TheoGibbons/mysql-browser)
+
+To use: download the installer from the site and run it. No account needed.
 
 The fastest and simplest MySQL and Postgres browser you'll use.
 
@@ -88,13 +99,13 @@ The fastest and simplest MySQL and Postgres browser you'll use.
 - Windows app
 - Auto updates
 - Built on Electron
-- Unsigned exe, so Windows complains on first install
+- Signed installer, though Windows may still warn on first install ([why](#why-does-windows-warn-me-about-your-apps-and-why-arent-they-on-the-play-store))
 - Supports SSH
 - Supports SSH with AWS IAM credentials
 
 **Use:** 2 · **Size:** 8
 
-## <img src="https://baby.sinkmailer.com/icon.svg" alt="App Icon" height="25px"> Measure the Baby
+## <img src="https://baby.sinkmailer.com/icon.svg" alt="" height="25px"> Measure the Baby
 
 ![Account required](https://img.shields.io/badge/account%20required-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![PDF print](https://img.shields.io/badge/pdf%20print-blue) ![CSV](https://img.shields.io/badge/csv-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -110,11 +121,51 @@ Easily track your baby's weight, height, head circumference and BMI. From birth 
 
 **Use:** 1 · **Size:** 4
 
-## <img src="https://baby-sign-language.vercel.app/_next/image?url=%2Fstatic%2Fimages%2Flogo.png&w=128&q=75" alt="App Icon" height="25px"> Baby Sign Language
+## <img src="https://learn-anyth.ing/icons/icon.svg" alt="" height="25px"> Learn Anything
+
+![Account optional](https://img.shields.io/badge/account%20optional-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![Spaced repetition](https://img.shields.io/badge/spaced%20repetition-blue) ![AI lessons](https://img.shields.io/badge/ai%20lessons-blue)
+
+[Link](https://learn-anyth.ing/) · [Studio](https://learn-anyth.ing/studio/)
+
+To use: click the link and pick a starter lesson. No account needed.
+
+Learn from interactive lessons a few questions at a time, typically one short session a night. Spaced repetition brings each question back just before you'd forget it.
+
+- 13 question types, including map pins, sliders, putting things in order, sorting into groups, tapping part of a picture, filling in blanks and spotting mistakes
+- A question can show text, a picture, audio or video
+- Starter lessons, a store of published lessons, and `.lesson` files you can share and import
+- Sign in, describe what you want to learn or attach documents (PDFs, slides, a meeting transcript), and the assistant writes a lesson in a minute or two
+- Write lessons by hand in the Studio
+- Works offline with no account. An account syncs your answers between devices
+- Installable PWA
+
+**Use:** 0 · **Size:** 8
+
+## <img src="https://dishly.sinkmailer.com/favicon.svg" alt="" height="25px"> Dishly
+
+![Account optional](https://img.shields.io/badge/account%20optional-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![AI recipe import](https://img.shields.io/badge/ai%20recipe%20import-blue)
+
+[Link](https://dishly.sinkmailer.com/)
+
+To use: click the link and open a recipe. You only need an account to add recipes or keep lists.
+
+A recipe site that installs as an app and keeps working offline.
+
+- Step-by-step cooking mode with timers
+- Shopping lists, favourites and your own lists
+- Amounts convert between metric and imperial and scale with the number of servings
+- English, French, German and Spanish
+- Add a recipe from photos of a recipe card or cookbook, from a link to a recipe site, or by describing it, and AI turns it into a recipe for you to check
+- Ask about a recipe while you read it, or have it changed ("I don't have Worcestershire sauce")
+- A bookmarklet saves recipes from sites that block the import
+
+**Use:** 0 · **Size:** 7
+
+## <img src="https://baby-sign-language.vercel.app/_next/image?url=%2Fstatic%2Fimages%2Flogo.png&w=128&q=75" alt="" height="25px"> Baby Sign Language
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Next.js](https://img.shields.io/badge/next.js-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://baby-sign-language.vercel.app/) · [GitHub](https://github.com/TheoGibbons/baby-sign-language)
+[Link](https://baby-sign-language.vercel.app/) · [GitHub](https://github.com/TheoGibbons/baby-sign-language)
 
 To use: click the link. Optionally create an account to save signs to a list.
 
@@ -130,27 +181,29 @@ Re-skin of [babysignlanguage.com](https://www.babysignlanguage.com).
 
 **Use:** 0 · **Size:** 4
 
-## <img src="https://www.shred-link.com/favicon.svg" alt="App Icon" height="25px"> Shred Link
+## <img src="https://www.shred-link.com/favicon.svg" alt="" height="25px"> Shred Link
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Self destructing](https://img.shields.io/badge/self%20destructing-blue) ![File uploads](https://img.shields.io/badge/file%20uploads-blue)
 
 [Link](https://www.shred-link.com/)
 
+To use: click the link, paste your secret or attach files, choose the limits, and send the link it gives you. No account needed.
+
 Share a secret over a link that destroys itself. Paste text, attach files, set a view limit and/or a time limit, and the content is erased from the server the moment either limit is reached. One container, no external services, no accounts.
 
 **Use:** 0 · **Size:** 4
 
-## <img src="https://theogibbons.github.io/password-generator/favicon.svg" alt="App Icon" height="25px"> Password Generator
+## <img src="https://theogibbons.github.io/password-generator/favicon.svg" alt="" height="25px"> Password Generator
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/password-generator/index.html) · [GitHub](https://github.com/TheoGibbons/password-generator)
+[Link](https://theogibbons.github.io/password-generator/index.html) · [GitHub](https://github.com/TheoGibbons/password-generator)
 
 Generates passwords... Simple.
 
 **Use:** 0 · **Size:** 1
 
-## <img src="https://theogibbons.github.io/timezone-converter/favicon.ico" alt="App Icon" height="25px" style="background:white"> Timezone Converter
+## <img src="https://theogibbons.github.io/timezone-converter/icons/icon-192.png" alt="" height="25px"> Timezone Converter
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -192,11 +245,11 @@ A drop-in chat widget that floats on the bottom-right of any website. It ships w
 
 **Use:** 5 · **Size:** 5
 
-## <img src="https://theogibbons.github.io/crafting-calc/favicon.svg" alt="App Icon" height="25px"> Crafting Calculator
+## <img src="https://theogibbons.github.io/crafting-calc/favicon.svg" alt="" height="25px"> Crafting Calculator
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Local save](https://img.shields.io/badge/local%20save-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/crafting-calc/index.html) · [GitHub](https://github.com/TheoGibbons/crafting-calc)
+[Link](https://theogibbons.github.io/crafting-calc/index.html) · [GitHub](https://github.com/TheoGibbons/crafting-calc)
 
 Design and optimise a production chain on an infinite canvas. Add machines, give them input and output rates, wire them together, and it works out the throughput and shows you where the bottlenecks are. Inspired by the production planners people build for factory simulation games.
 
@@ -213,7 +266,7 @@ Design and optimise a production chain on an infinite canvas. Add machines, give
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/tailwind-class-search/frontend/public/index.html) · [GitHub](https://github.com/TheoGibbons/tailwind-class-search)
+[Link](https://theogibbons.github.io/tailwind-class-search/frontend/public/index.html) · [GitHub](https://github.com/TheoGibbons/tailwind-class-search)
 
 Search a Tailwind CSS build by class name *or* by the CSS property it produces. Useful when you know the CSS you want but not what Tailwind calls it.
 
@@ -227,7 +280,7 @@ Search a Tailwind CSS build by class name *or* by the CSS property it produces. 
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/colour-matcher/index.html) · [Colour average](https://theogibbons.github.io/colour-matcher/color-average.html) · [GitHub](https://github.com/TheoGibbons/colour-matcher)
+[Link](https://theogibbons.github.io/colour-matcher/index.html) · [Colour average](https://theogibbons.github.io/colour-matcher/color-average.html) · [GitHub](https://github.com/TheoGibbons/colour-matcher)
 
 Find the part of an image that most closely matches a colour you pick. Built for matching yarn against a photo, but it works for anything.
 
@@ -259,11 +312,11 @@ Inspired by a Reddit post suggesting you could shrink files this way and back th
 
 **Use:** 1 · **Size:** 1
 
-## <img src="https://theogibbons.github.io/image-measurer/favicon.ico" alt="App Icon" height="25px"> Image Measurer
+## <img src="https://theogibbons.github.io/image-measurer/favicon.ico" alt="" height="25px"> Image Measurer
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Export Image](https://img.shields.io/badge/export%20image-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/image-measurer/index.html) · [GitHub](https://github.com/TheoGibbons/image-measurer)
+[Link](https://theogibbons.github.io/image-measurer/index.html) · [GitHub](https://github.com/TheoGibbons/image-measurer)
 
 Measure distances and angles on an image. Set a units-per-pixel scale and the measurements come out in real-world units.
 
@@ -310,11 +363,11 @@ Adds image zooming to a web page. Wrap an image in a `.zoomer-container` div, in
 
 **Use:** 2 · **Size:** 2
 
-## <img src="https://theogibbons.github.io/box/icon.svg" alt="App Icon" height="25px"> Box
+## <img src="https://theogibbons.github.io/box/icon.svg" alt="" height="25px"> Box
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/box/) · [GitHub](https://github.com/TheoGibbons/box)
+[Link](https://theogibbons.github.io/box/) · [GitHub](https://github.com/TheoGibbons/box)
 
 To use: click the link. Best on a phone — allow motion access if prompted, then tilt and shake it to move the objects. No account needed.
 
@@ -334,7 +387,7 @@ Hundreds of 3D objects in a shallow box behind your screen. Moving your phone ch
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![No dependencies](https://img.shields.io/badge/no%20dependencies-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/tank-simulator/index.html) · [GitHub](https://github.com/TheoGibbons/tank-simulator)
+[Link](https://theogibbons.github.io/tank-simulator/index.html) · [GitHub](https://github.com/TheoGibbons/tank-simulator)
 
 Drive a tank with an accelerator, a steering wheel and a gear lever, and watch those three inputs get converted into thrust for each individual track. A demonstration of differential drive kinematics on an HTML5 canvas.
 
@@ -351,7 +404,7 @@ Drive a tank with an accelerator, a steering wheel and a gear lever, and watch t
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/bezier-curve-drawer/index.html) · [GitHub](https://github.com/TheoGibbons/bezier-curve-drawer)
+[Link](https://theogibbons.github.io/bezier-curve-drawer/index.html) · [GitHub](https://github.com/TheoGibbons/bezier-curve-drawer)
 
 A visualiser for the canvas `bezierCurveTo()` function. Click four times to place a curve's points, then drag any of them around to see what the arguments actually do. Each new curve continues from the last one's end point.
 
@@ -374,11 +427,33 @@ A loading spinner drawn on a canvas. One script, no dependencies — call `infin
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/matrix-multiplication/index.html) · [GitHub](https://github.com/TheoGibbons/matrix-multiplication)
+[Link](https://theogibbons.github.io/matrix-multiplication/index.html) · [GitHub](https://github.com/TheoGibbons/matrix-multiplication)
 
 Multiply two matrices. Add or remove rows and columns on either matrix, and the result updates as you type.
 
 **Use:** 0 · **Size:** 0
+
+## <img src="https://raw.githubusercontent.com/TheoGibbons/item-planner/main/Addon/curseforge/logo.svg" alt="" height="25px"> ItemPlanner
+
+![Game addon](https://img.shields.io/badge/game%20addon-blue) ![World of Warcraft](https://img.shields.io/badge/world%20of%20warcraft-blue) ![CurseForge](https://img.shields.io/badge/curseforge-blue) ![Lua](https://img.shields.io/badge/lua-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+
+[CurseForge](https://www.curseforge.com/wow/addons/itemplanner) · [Download](https://github.com/TheoGibbons/item-planner/releases/latest) · [GitHub](https://github.com/TheoGibbons/item-planner)
+
+To use: install it with the CurseForge app, or unzip the download into `World of Warcraft\_forever_\Interface\AddOns`. Then type `/ip` in game.
+
+A WoW Forever addon that finds the best gear for a class, a level and a faction, scored by stat weights you set, and tells you where each item comes from.
+
+- Shows the best few items for every slot at your level, and how much each one gains on what you're wearing
+- Plan for another class, faction or level, including a character you haven't made yet
+- Built-in stat weights for dealing damage and tanking, calculated with the WoWSims Forever simulator, or set your own
+- Gear lists, each with its own class, level and weights, and a talent plan that takes one point a level
+- Import a talent build from Wowhead's talent calculator
+- Share a gear list with another player as text
+- Filters for quest rewards, drops, vendors, crafted items, PvP rewards and each raid
+- Auction prices for bind-on-equip items when the Auctionator addon is installed
+- Ticks the items you already have, worn or in your bags or bank
+
+**Use:** 1 · **Size:** 7
 
 ## Professionator
 
@@ -440,24 +515,65 @@ Dumps your MySQL databases, zips them up alongside your web directories, and upl
 
 **Use:** 6 · **Size:** 5
 
-## <img src="https://raw.githubusercontent.com/TheoGibbons/privacy-screen/refs/heads/main/src/PrivacyScreen/Assets/app.ico" alt="App Icon" height="25px"> Privacy Screen
+## <img src="https://raw.githubusercontent.com/TheoGibbons/privacy-screen/refs/heads/main/src/PrivacyScreen/Assets/app.ico" alt="" height="25px"> Privacy Screen
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Windows](https://img.shields.io/badge/windows-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![Portable](https://img.shields.io/badge/portable-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[GitHub](https://github.com/TheoGibbons/privacy-screen)
+[Download](https://github.com/TheoGibbons/privacy-screen/releases/latest) · [GitHub](https://github.com/TheoGibbons/privacy-screen)
 
-To use: launch `dist\PrivacyScreen.exe`. Type `unlock` to restore the desktop.
+To use: download `PrivacyScreen-Windows-x64.exe` and run it. Type `unlock` to restore the desktop.
 
-Cover all your monitors with a black screen and a small "type unlock" caption. A visual privacy cover with a fixed unlock phrase.
+Cover all your monitors with a black screen and a small "type unlock" caption.
 
 - Covers every monitor and adapts when monitors are added or removed
 - Suppresses ordinary keyboard and mouse input, and hides the cursor
-- One self-contained Windows x64 EXE, with no .NET installation needed to run it
+- Choose your own caption and unlock word with `--caption` and `--unlock`, for example in a desktop shortcut
+- One self-contained Windows x64 EXE, with no .NET installation needed to run it. It isn't signed, so SmartScreen may warn the first time you run it
 - Restores the cursor on exit, with a helper to recover it after a crash
 
 **Use:** 0 · **Size:** 0
 
-## <img src="https://theogibbons.github.io/whitehorse-activities/icon.svg" alt="App Icon" height="25px"> What's On Today (Whitehorse Activities)
+## Windows Terminal session drawer
+
+![Windows](https://img.shields.io/badge/windows-blue) ![Portable](https://img.shields.io/badge/portable-blue) ![Fork](https://img.shields.io/badge/fork-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+
+[Download](https://github.com/TheoGibbons/terminal/releases/latest) · [GitHub](https://github.com/TheoGibbons/terminal)
+
+To use: download the ZIP, extract it, and run `WindowsTerminal.exe`. It doesn't change an installed Windows Terminal.
+
+My fork of Windows Terminal, with a sidebar that shows a live preview of every tab. You can see which sessions are busy, which have finished and which need you, without switching to them.
+
+- Each card shows the last ten lines of text in its tab, in that session's own colours, with the tab title and working directory
+- A spinner while a session is working, and colours for a bell, a pending notification or a closed session
+- Right-click a card for **Notify me when this finishes…**, with an optional callback URL such as an ntfy.sh topic
+- Pane notes: a small **+** in each pane's corner opens a note, so you can write down what that pane is for
+- Buttons at the bottom of the drawer open a new tab with one of your profiles
+- Hide the drawer with one click, or turn it off in Settings
+- Portable x64 build. It isn't signed, so SmartScreen may warn the first time you run it
+
+**Use:** 2 · **Size:** 9
+
+## <img src="https://raw.githubusercontent.com/TheoGibbons/OnTopReplica/master/OriginalAssets/new-flat-logo-64.png" alt="" height="25px"> OnTopReplica
+
+![Windows](https://img.shields.io/badge/windows-blue) ![Fork](https://img.shields.io/badge/fork-blue) ![Installer or portable](https://img.shields.io/badge/installer%20or%20portable-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+
+[Download](https://github.com/TheoGibbons/OnTopReplica/releases/latest) · [GitHub](https://github.com/TheoGibbons/OnTopReplica)
+
+To use: install the MSI or extract the portable ZIP, run it, and pick a window to clone.
+
+A live, always-on-top copy of any window, or just part of one. Useful for keeping an eye on a build, a log or a video while you work in something else. It's a fork of [LorenzCK/OnTopReplica](https://github.com/LorenzCK/OnTopReplica), whose last release was in 2018.
+
+- Clone a whole window or just a region of it, and save regions for later
+- Adjustable opacity, and click-through so it works as an overlay
+- Click forwarding, to use the original window through the copy
+- Lock it to a corner of the screen, or size it to half, a quarter or fullscreen
+- My fork fixes a 10-second freeze on launch, keeps the copy above the taskbar, and hides the window border while cloning
+- It checks this fork's releases for updates, and comes as an MSI installer or a portable ZIP
+- Needs .NET Framework 4.7, which is built into Windows 10 and 11
+
+**Use:** 1 · **Size:** 2
+
+## <img src="https://theogibbons.github.io/whitehorse-activities/icon.svg" alt="" height="25px"> What's On Today (Whitehorse Activities)
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Hourly updates](https://img.shields.io/badge/hourly%20updates-blue) ![GitHub Actions](https://img.shields.io/badge/github%20actions-blue) ![No dependencies](https://img.shields.io/badge/no%20dependencies-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -465,7 +581,7 @@ Cover all your monitors with a black screen and a small "type unlock" caption. A
 
 To use: click the link. No account needed.
 
-One page that shows today's swimming and ice skating sessions from the City of Whitehorse booking site, plus the Polarettes open-gym drop-in schedule. You don't have to click through the city's booking calendars to find out what's on.
+One page that shows today's swimming, skating, recreation drop-ins and community events from the City of Whitehorse booking site, plus the Polarettes open-gym drop-in schedule. You don't have to click through the city's booking calendars to find out what's on.
 
 - A GitHub Action scrapes the sources every hour and publishes a static page to GitHub Pages
 - Sessions that have finished are dimmed, and the ones running now are highlighted
@@ -475,7 +591,7 @@ One page that shows today's swimming and ice skating sessions from the City of W
 
 **Use:** 0 · **Size:** 1
 
-## <img src="https://theogibbons.github.io/record-yourself/icons/icon.svg" alt="App Icon" height="25px"> Record Yourself
+## <img src="https://theogibbons.github.io/record-yourself/icons/icon.svg" alt="" height="25px"> Record Yourself
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![No dependencies](https://img.shields.io/badge/no%20dependencies-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -497,17 +613,17 @@ Works like Slack's "Record video clip". Record your camera, your screen, or both
 
 ## Render Service (Playwright)
 
-![API](https://img.shields.io/badge/api-blue) ![Docker](https://img.shields.io/badge/docker-blue) ![Self hostable](https://img.shields.io/badge/self%20hostable-blue) ![Playwright](https://img.shields.io/badge/playwright-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
+![API](https://img.shields.io/badge/api-blue) ![AWS Lambda](https://img.shields.io/badge/aws%20lambda-blue) ![Docker](https://img.shields.io/badge/docker-blue) ![Self hostable](https://img.shields.io/badge/self%20hostable-blue) ![Playwright](https://img.shields.io/badge/playwright-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
 [GitHub](https://github.com/TheoGibbons/playwright)
 
-To use:
+To use: you need an API key from me, or deploy your own copy to AWS. Then:
 ```bash
-KEY=<the API_KEYS>
+KEY=<your API key>
 curl -H "Authorization: Bearer $KEY" -H 'content-type: application/json' -d '{"url":"https://example.com"}' -o page.png https://playwright.sinkmailer.com/render
 ```
 
-An HTTP API that opens a URL in headless Chromium, waits for the page's JavaScript to finish, and sends back a full-page screenshot, a PDF, the rendered HTML or an MHTML archive. Protected by API keys and runs as a single Docker container.
+An HTTP API that opens a URL in headless Chromium, waits for the page's JavaScript to finish, and sends back a full-page screenshot, a PDF, the rendered HTML or an MHTML archive. Protected by API keys, it runs on AWS Lambda behind CloudFront, and the same Docker image runs locally.
 
 - PNG, JPEG, WebP, PDF, HTML or MHTML from one endpoint
 - You choose how to wait for single-page apps: until the page settles, an element appears, a JS expression is true, or the network goes idle
@@ -515,13 +631,15 @@ An HTTP API that opens a URL in headless Chromium, waits for the page's JavaScri
 - Tall pages are captured in tiles and stitched together, so they don't come out with repeated or blank sections. Pages that are still too tall can be truncated, scaled down, returned as a zip of tiles, or rejected
 - Optionally blocks ads, trackers and cookie banners, or hides elements by selector
 - All of Chromium's traffic goes through a proxy that refuses private and internal addresses, so nobody can use it to reach your network
+- Each Lambda instance renders one page at a time, and more start as requests arrive
+- A monthly spend limit switches it off if the AWS bill passes the budget ($5 by default)
+- A deploy only finishes once the new version answers its health check. If it doesn't, the previous version is put back
 - Closes Chromium when it's idle to save memory
-- Deploys on push to `main` with zero downtime, behind Traefik
 - The tests drive a real browser end to end
 
-**Use:** 0 · **Size:** 2
+**Use:** 8 · **Size:** 5
 
-## <img src="https://theogibbons.github.io/markdown-live-preview/favicon.png" alt="App Icon" height="25px"> Markdown Live Preview
+## <img src="https://theogibbons.github.io/markdown-live-preview/favicon.png" alt="" height="25px"> Markdown Live Preview
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![PWA](https://img.shields.io/badge/pwa-blue) ![Offline](https://img.shields.io/badge/offline-blue) ![Fork](https://img.shields.io/badge/fork-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -540,7 +658,7 @@ A Markdown editor with a live preview beside it. It's a fork of [tanabe/markdown
 
 **Use:** 0 · **Size:** 1
 
-## <img src="https://short.sinkmailer.com/favicon.svg" alt="App Icon" height="25px"> URL Shortener
+## <img src="https://short.sinkmailer.com/favicon.svg" alt="" height="25px"> URL Shortener
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![QR code](https://img.shields.io/badge/qr%20code-blue) ![Expiring links](https://img.shields.io/badge/expiring%20links-blue) ![API](https://img.shields.io/badge/api-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
@@ -559,11 +677,11 @@ Paste a long URL and get back a short one, like `https://short.sinkmailer.com/Ab
 
 **Use:** 0 · **Size:** 3
 
-## <img src="https://theogibbons.github.io/to-qr/favicon.svg" alt="App Icon" height="25px"> To QR
+## <img src="https://theogibbons.github.io/to-qr/favicon.svg" alt="" height="25px"> To QR
 
 ![No account](https://img.shields.io/badge/no%20account-blue) ![Client side](https://img.shields.io/badge/client%20side-blue) ![QR code](https://img.shields.io/badge/qr%20code-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
 
-[Demo](https://theogibbons.github.io/to-qr/index.html) · [GitHub](https://github.com/TheoGibbons/to-qr)
+[Link](https://theogibbons.github.io/to-qr/index.html) · [GitHub](https://github.com/TheoGibbons/to-qr)
 
 To use: click the link and start typing. No account needed.
 
@@ -663,7 +781,7 @@ Yes. A bunch, the ones listed above are just the ones that have something public
 
 ## What do you use to build and host them?
 
-- WSL and Windows Terminal (my own heavily modified fork)
+- WSL and Windows Terminal ([my own heavily modified fork](#windows-terminal-session-drawer))
 - IntelliJ IDEA
 - Notepad++ (the best piece of software ever written)
 - Claude and Codex
