@@ -10,7 +10,7 @@ Each project has two ratings, scored between 0 and 10:
 - **Desktop and phone:** [Remote Desktop](#-remote-desktop) · [MySQL Browser](#-mysql-browser) · [Privacy Screen](#-privacy-screen) · [Windows Terminal session drawer](#windows-terminal-session-drawer) · [OnTopReplica](#-ontopreplica)
 - **In the browser:** [Notes](#-notes-aka-simple-drawing-pad) · [Sink Mailer](#-sink-mailer) · [Measure the Baby](#-measure-the-baby) · [Learn Anything](#-learn-anything) · [Dishly](#-dishly) · [Baby Sign Language](#-baby-sign-language) · [Shred Link](#-shred-link) · [URL Shortener](#-url-shortener) · [Password Generator](#-password-generator) · [Timezone Converter](#-timezone-converter) · [Record Yourself](#-record-yourself) · [Markdown Live Preview](#-markdown-live-preview) · [To QR](#-to-qr) · [What's On Today](#-whats-on-today-whitehorse-activities) · [Crafting Calculator](#-crafting-calculator) · [Tailwind Class Search](#tailwind-class-search) · [Colour Matcher](#colour-matcher) · [QR Video](#qr-video) · [Image Measurer](#-image-measurer) · [Box](#-box) · [Tank Track Simulator](#tank-track-simulator) · [Bezier Curve Drawer](#bezier-curve-drawer) · [Matrix Multiplication Calculator](#matrix-multiplication-calculator)
 - **Libraries:** [Chatbot Widget](#chatbot-widget) · [Audio Visualiser](#audio-visualiser) · [JS Zoomer](#js-zoomer) · [Infinite Spinner](#infinite-spinner)
-- **Game add-ons and mods:** [ItemPlanner](#-itemplanner) · [Professionator](#professionator) · [Astroneer EVA Spawn Fix](#astroneer-eva-spawn-fix)
+- **Game add-ons and mods:** [ItemPlanner](#-itemplanner) · [Astroneer EVA Spawn Fix](#astroneer-eva-spawn-fix)
 - **Servers and APIs:** [Render Service](#render-service-playwright) · [Unix Simple Website Backup](#unix-simple-website-backup)
 - **Questions:** [why I build them, privacy, and more](#info)
 
@@ -454,27 +454,6 @@ A WoW Forever addon that finds the best gear for a class, a level and a faction,
 - Ticks the items you already have, worn or in your bags or bank
 
 **Use:** 1 · **Size:** 7
-
-## Professionator
-
-![Game addon](https://img.shields.io/badge/game%20addon-blue) ![World of Warcraft](https://img.shields.io/badge/world%20of%20warcraft-blue) ![Lua](https://img.shields.io/badge/lua-blue) ![Open source](https://img.shields.io/badge/open%20source-blue)
-
-[GitHub](https://github.com/TheoGibbons/professionator)
-
-To use: drop the folder into `World of Warcraft\_classic_\Interface\AddOns`. Reagent pricing comes from the Auctionator addon, so install that too.
-
-A World of Warcraft Classic addon that works out the cheapest way to level a profession from one skill level to another. It opens alongside the trade skills window and tells you what to craft at every skill point along the way.
-
-- Weighs every candidate recipe at each skill point and picks the cheapest overall path, rather than just the cheapest next step
-- Prices reagents from the auction house and vendors through Auctionator
-- Spends the reagents already in your bags and bank before costing anything you'd have to buy
-- Knows which recipes your character already has, so it doesn't charge you to train them twice
-- Factors in training cost and cast time
-- Recipe database is generated from game data — Enchanting and Engineering so far, the rest are on the TODO list
-- Ships with its own in-game unit test runner (`/professionator test`)
-- Built on Ace3, with an options panel in the Blizzard settings window
-
-**Use:** 5 · **Size:** 5
 
 ## Astroneer EVA Spawn Fix
 
